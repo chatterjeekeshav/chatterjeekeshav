@@ -36,3 +36,4 @@ An end-to-end retail data engineering project implementing incremental ingestion
 ### 🤝 Connect With Me
 
 - GitHub: [@chatterjeekeshav](https://github.com/chatterjeekeshav)
+- Email: keshavchatterjee722@gmail.com
